@@ -1,0 +1,5 @@
+Hello Everyone
+
+Welcome to Cyber Security.
+
+This is my first XOR Encryption Project.
